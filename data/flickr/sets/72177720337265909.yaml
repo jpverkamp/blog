@@ -1,0 +1,47 @@
+can_comment: 0
+count_comments: '0'
+count_photos: 24
+count_videos: 0
+count_views: '6'
+date_create: '1795832992'
+date_update: '1795833119'
+description: It's been a bit since I've made a photoset, but once again we found our
+  way to Spring Mill on Black Friday. A good tradition. Rainy and cold, but still
+  a great day.
+farm: 66
+id: '72177720337265909'
+needs_interstitial: 0
+owner: 27191036@N05
+photos:
+- '55677949580'
+- '55677949035'
+- '55677537951'
+- '55677703519'
+- '55677948805'
+- '55677538386'
+- '55677644438'
+- '55677645158'
+- '55677949505'
+- '55677538571'
+- '55677644868'
+- '55677539031'
+- '55676536212'
+- '55677704764'
+- '55676535997'
+- '55677645978'
+- '55677645553'
+- '55677950430'
+- '55677540461'
+- '55677539936'
+- '55677645938'
+- '55677950935'
+- '55676537072'
+- '55677706114'
+primary: '55677949580'
+secret: bd7f359c3a
+server: '65535'
+sorting_option_id: date-taken-asc
+title: Spring Mills 2026
+username: jpverkamp
+videos: 0
+visibility_can_see_set: 1
